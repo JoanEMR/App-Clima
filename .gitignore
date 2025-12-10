@@ -1,0 +1,25 @@
+
+##  3. `.gitignore`  
+*(Evita subir archivos innecesarios o sensibles a Git)*
+
+```gitignore
+# Entorno virtual
+.venv/
+env/
+venv/
+
+# Archivos de configuración sensibles
+.env
+
+# Archivos del sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Historial local (opcional: puedes subirlo si quieres mantener historial en repo)
+# history.json
+
+# Logs y backups
+*.log
+*.bak
